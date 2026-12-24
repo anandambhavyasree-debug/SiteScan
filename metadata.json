@@ -1,0 +1,6 @@
+{
+  "name": "SiteScan",
+  "description": "See Disasters. Understand Damage. Prioritize Response. AI-powered global disaster intelligence and emergency response system.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
